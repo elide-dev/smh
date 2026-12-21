@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2026 SMH contributors
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+paths:
+  '.github/workflows/*.{yml,yaml}':
+    ignore:
+      # actionlint 1.7.12 predates GitHub's repository-relative action syntax.
+      - '^specifying action "(?:\$/\.github/actions/setup)" in invalid format because ref is missing\.'

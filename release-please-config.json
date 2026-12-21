@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "release-type": "rust",
+      "draft": true,
+      "force-tag-creation": true,
+      "include-component-in-tag": false,
+      "initial-version": "0.1.0",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "elide.pkl"
+        },
+        {
+          "type": "generic",
+          "path": "src/main/java/dev/elide/smh/cli/Main.java"
+        },
+        {
+          "type": "generic",
+          "path": "src/test/java/dev/elide/smh/cli/CliTest.java"
+        }
+      ]
+    }
+  }
+}
